@@ -1,0 +1,8 @@
+FROM gcc:4.9
+
+COPY . /Server
+WORKDIR /Server/
+
+RUN gcc -std=gnu99 -Wall -Wextra -O2 -o udp_server udp_server.c
+
+ENTRYPOINT ["./udp_server"]

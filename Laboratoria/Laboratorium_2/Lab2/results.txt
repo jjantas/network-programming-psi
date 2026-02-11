@@ -1,0 +1,15 @@
+Will listen on  0.0.0.0 : 8000
+Connect from:  ('172.21.17.3', 53756)
+(0, 1, 8620, 'WCvRHMtRKNJlQglGCPqwzLttwNrriQaAiriIFmvJxsyVVvfzLMGRkapCGxnZLCMPmeLKw') Łączna liczba odebranych segmentów 10
+(1, 2, 24736, 'gSEDDuZVHZiETINGPwVYwHkgmCT') Łączna liczba odebranych segmentów 15
+(2, 3, 30273, 'EhONDSsMPysLHawIlmeQcJXDaHskBFv') Łączna liczba odebranych segmentów 20
+(3, 4, 27802, 'tMapBYuzHOOkKDcyeyjnGrpZzahsXIPIIQHtLxAQAlGTOTqBovbguSpqlXVJKYNwiubtRWEVUThoAzLaPFEXpq') Łączna liczba odebranych segmentów 33
+(4, 5, 30112, 'oWEyoWfenXOOhQtOlQLGPSCPEGZgEsuXjIkqHDbEbcy') Łączna liczba odebranych segmentów 39
+(5, 6, 3467, 'LPXjyzjcJKGgfVgGVdLnzNGaaxEOqaZHrtALvqGXuEFUXLLpRAPSyRnCncHnOBbxvtaclEQEgwurlsbQ') Łączna liczba odebranych segmentów 51
+(6, 7, 7344, 'ftPyLsHMiCjRVElpefPuWbTNtXbDXzQwiCGIBLPFIlsnKqjnoEqqKfOaFOASuELtNXDXmkfUrQvVdhHBUefPBHb') Łączna liczba odebranych segmentów 63
+(7, 8, 10248, 'qTudZlptxZTSxqxjwDQfBcTAIHnCNhhtoEsufYlFydVspOsGntMyTiMXOInwYbsvdShlWQRoWDIqKmfuUgpxskHBacPqTQtTQqbx') Łączna liczba odebranych segmentów 77
+(8, 9, 8789, 'UlUEnJwqUtAjjnoQXloLjqZIOCZmMlsLuLaaAMyezuItKuUsTcAvtoQqs') Łączna liczba odebranych segmentów 85
+(9, 10, 18773, 'aHthokQrzr') Łączna liczba odebranych segmentów 88
+(10, 11, 19362, 'mbaXfdhAtpxeWNdzGPCgXhjokKVYbnUsrVUIELNRCALryElYmoCX') Łączna liczba odebranych segmentów 96
+(11, 12, 9997, 'JVHTuGIHOfzegvjbnXNxKZmhEnoknbttwWBzdWewmwWHwfleOuvnpOJ') Łączna liczba odebranych segmentów 104
+(12, 13, 9569, 'LOILqalIDHVgvlQhGaITAHlqJhiFUOvdtGNGiukumZofPTdFPedXLEUIdtABzYwlHrjwkNmedtgfrnPsTBPWtEhFpoUIzoH') Łączna liczba odebranych segmentów 117

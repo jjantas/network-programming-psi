@@ -1,0 +1,4 @@
+FROM python:3
+ADD tcp_server_to.py /
+ENTRYPOINT [ "python", "-u", "./tcp_server_to.py" ]
+CMD [ "8000" ]

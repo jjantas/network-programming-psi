@@ -1,0 +1,3 @@
+FROM python:3
+ADD tcp_client.py /
+ENTRYPOINT [ "python", "-u", "./tcp_client.py" ]

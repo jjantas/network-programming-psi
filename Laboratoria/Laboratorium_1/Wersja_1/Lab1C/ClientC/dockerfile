@@ -1,0 +1,5 @@
+FROM gcc:4.9
+COPY . /Client
+WORKDIR /Client
+RUN gcc -o client_c client_c.c
+CMD  ["./client_c", "z17_udp_server_c", "8888"]

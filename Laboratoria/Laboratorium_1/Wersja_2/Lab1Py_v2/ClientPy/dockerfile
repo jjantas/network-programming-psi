@@ -1,0 +1,6 @@
+FROM python:3
+
+COPY . /ClientPy
+WORKDIR /ClientPy
+
+ENTRYPOINT ["python3", "-u", "client_python.py"]

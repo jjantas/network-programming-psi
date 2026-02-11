@@ -1,0 +1,7 @@
+FROM python:3
+
+COPY . /ServerPy
+WORKDIR /ServerPy
+
+# -u = unbuffered stdout/stderr, logi od razu lecą na docker logs
+ENTRYPOINT ["python3", "-u", "server_python.py"]

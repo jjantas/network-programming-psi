@@ -1,0 +1,6 @@
+FROM gcc:4.9
+COPY . /Server
+WORKDIR /Server/
+RUN gcc -o server_c server_c.c
+EXPOSE 8888
+CMD ["./server_c", "8888"]
